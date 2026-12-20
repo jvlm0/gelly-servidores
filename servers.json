@@ -1,7 +1,5 @@
 {
   "servers": {
-    "br": "wss://br.seudominio.com/ws",
-    "na": "wss://na.seudominio.com/ws",
-    "eu": "wss://eu.seudominio.com/ws"
+    "br": "wss://64-177-209-109.sslip.io/ws"
   }
 }
