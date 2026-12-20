@@ -1,0 +1,7 @@
+{
+  "servers": {
+    "br": "wss://br.seudominio.com/ws",
+    "na": "wss://na.seudominio.com/ws",
+    "eu": "wss://eu.seudominio.com/ws"
+  }
+}
