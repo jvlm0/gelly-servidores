@@ -2,6 +2,7 @@
   "servers": {
     "br": "wss://64-177-208-139.sslip.io/ws",
     "na": "wss://45-76-8-232.sslip.io/ws",
+    "eu": "wss://192-248-179-42.sslip.io/ws",
     "asia": "wss://66-42-51-162.sslip.io/ws"
   }
 }
